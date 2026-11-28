@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on cybersecurity projects and exploring real-world security challenges.<br><br>I'm looking to collaborate on open-source projects, cybersecurity tools, and innovative tech ideas.<br><br>I'm looking for help with advanced networking, ethical hacking, and practical security research.<br><br> I'm currently learning Python, Linux, Network Security, VAPT, and Web Application Security.<br><br>Ask me about Python, Cybersecurity, Linux, Networking, and my latest experiments.<br><br>Fun fact: I love figuring out how things work, breaking them (ethically), and building them better.
+I'm currently working on cybersecurity projects and exploring real-world security challenges.<br>I'm looking to collaborate on open-source projects, cybersecurity tools, and innovative tech ideas.<br>I'm looking for help with advanced networking, ethical hacking, and practical security research.<br>I'm currently learning Python, Linux, Network Security, VAPT, and Web Application Security.<br>Ask me about Python, Cybersecurity, Linux, Networking, and my latest experiments.<br>Fun fact: I love figuring out how things work, breaking them (ethically), and building them better.
 
 
 ## 🌐 Socials:
